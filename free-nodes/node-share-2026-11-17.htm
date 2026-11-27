@@ -276,14 +276,19 @@ A：完全不需要。Shadowrocket是App Store上架的正规应用，功能完�
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>何为 multiplex (mux)，启用后会有哪些利弊？</h5></div>
+    <div class="panel-body">
+        mux 是多路复用技术，可在单一连接上传输多路流量，从而减少握手次数与连接开销。优点是提升短连接并发效率，缺点是在丢包或单连接异常时可能影响多条会话并增加调试复杂度。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>V2Ray 如何实现分流规则？</h5></div>
+    <div class="panel-body">
+        V2Ray 使用 routing 模块实现分流，可根据目标域名、IP、端口或协议类型决定流量走向。用户可自定义多个 outbound，并通过规则实现国内直连、国外代理等智能路由功能。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>SSR 协议混淆如何增强安全性？</h5></div>
     <div class="panel-body">
         SSR 可通过选择混淆方式和协议组合隐藏真实流量特征，降低被 DPI 检测和封锁风险。合理配置可提高节点隐蔽性和长期可用性，保证科学上网体验稳定可靠。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 可以自定义规则吗？</h5></div>
-    <div class="panel-body">
-        可以。WinXray 支持编辑路由规则文件，用户可设置域名白名单或黑名单，实现分流策略。例如国内流量直连、国外流量走代理，从而提高网络访问效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Clash 的延迟检测如何帮助节点选择？</h5></div>
@@ -296,14 +301,9 @@ A：完全不需要。Shadowrocket是App Store上架的正规应用，功能完�
         在 WinXray 界面中点击“导入订阅”选项，将机场提供的订阅链接粘贴进去。点击更新后，WinXray 会自动下载节点配置并生成列表，用户可手动选择或自动切换延迟最低的节点使用。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Trojan-go 如何启用 WebSocket 支持？</h5></div>
+    <div class="panel-heading"><h5>WinXray 可以自定义规则吗？</h5></div>
     <div class="panel-body">
-        在配置文件中将 transport 参数设置为 websocket，并指定 path 路径。客户端需同步使用相同路径及主机名。这样可将 Trojan 流量伪装为普通 WebSocket 通信以提升隐蔽性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray 如何实现分流规则？</h5></div>
-    <div class="panel-body">
-        V2Ray 使用 routing 模块实现分流，可根据目标域名、IP、端口或协议类型决定流量走向。用户可自定义多个 outbound，并通过规则实现国内直连、国外代理等智能路由功能。<hr />    </div>
+        可以。WinXray 支持编辑路由规则文件，用户可设置域名白名单或黑名单，实现分流策略。例如国内流量直连、国外流量走代理，从而提高网络访问效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Nekobox 是否可以管理多客户端节点？</h5></div>
@@ -311,9 +311,9 @@ A：完全不需要。Shadowrocket是App Store上架的正规应用，功能完�
         可以。Nekobox 与 Shadowsocks、Clash 等客户端独立运行，互不干扰。结合策略组使用，可灵活分配节点，实现多客户端管理和流量优化。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>何为 multiplex (mux)，启用后会有哪些利弊？</h5></div>
+    <div class="panel-heading"><h5>WinXray 节点健康检测如何提升网络体验？</h5></div>
     <div class="panel-body">
-        mux 是多路复用技术，可在单一连接上传输多路流量，从而减少握手次数与连接开销。优点是提升短连接并发效率，缺点是在丢包或单连接异常时可能影响多条会话并增加调试复杂度。<hr />    </div>
+        WinXray 会定期检测节点延迟和丢包率，并结合策略组自动切换到最优节点。避免高延迟或失效节点，提高网页浏览、视频播放和游戏连接的稳定性和速度。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>QuantumultX 分流规则如何优化游戏体验？</h5></div>
@@ -321,9 +321,9 @@ A：完全不需要。Shadowrocket是App Store上架的正规应用，功能完�
         QuantumultX 可按端口、协议或应用设置分流规则，将游戏流量走低延迟节点。结合策略组自动切换，可保证游戏连接稳定，减少掉线和延迟，提高流畅度。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>WinXray 节点健康检测如何提升网络体验？</h5></div>
+    <div class="panel-heading"><h5>Trojan-go 如何启用 WebSocket 支持？</h5></div>
     <div class="panel-body">
-        WinXray 会定期检测节点延迟和丢包率，并结合策略组自动切换到最优节点。避免高延迟或失效节点，提高网页浏览、视频播放和游戏连接的稳定性和速度。    </div>
+        在配置文件中将 transport 参数设置为 websocket，并指定 path 路径。客户端需同步使用相同路径及主机名。这样可将 Trojan 流量伪装为普通 WebSocket 通信以提升隐蔽性。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -371,16 +371,16 @@ A：完全不需要。Shadowrocket是App Store上架的正规应用，功能完�
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/node-share-2026-11-17.htm" title="免费Clash/V2Ray | 11月17日21.2M/S|免费SSR节点/Shadowrocket节点/Trojan节点/V2ray节点/Singbox节点/Clash节点节点推荐">免费Clash/V2Ray | 11月17日21.2M/S|免费SSR节点/Shadowrocket节点/Trojan节点/V2ray节点/Singbox节点/Clash节点节点推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-meta-github-2026-10-11.htm" title="免费Clash/V2Ray | 10月11日21.9M/S|免费SSR节点/V2ray节点/Trojan节点/Clash节点/Singbox节点/Shadowrocket节点节点推荐">免费Clash/V2Ray | 10月11日21.9M/S|免费SSR节点/V2ray节点/Trojan节点/Clash节点/Singbox节点/Shadowrocket节点节点推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-2-clash-node.htm" title="免费Clash/V2Ray | 11月2日18.4M/S|免费Clash节点/Shadowrocket节点/Singbox节点/Trojan节点/V2ray节点/SSR节点节点推荐">免费Clash/V2Ray | 11月2日18.4M/S|免费Clash节点/Shadowrocket节点/Singbox节点/Trojan节点/V2ray节点/SSR节点节点推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-2026-11-1.htm" title="免费Clash/V2Ray | 11月1日18.8M/S|免费V2ray节点/SSR节点/Trojan节点/Singbox节点/Shadowrocket节点/Clash节点节点推荐">免费Clash/V2Ray | 11月1日18.8M/S|免费V2ray节点/SSR节点/Trojan节点/Singbox节点/Shadowrocket节点/Clash节点节点推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-2026-11-13.htm" title="免费Clash/V2Ray | 11月13日18.3M/S|免费Shadowrocket节点/Clash节点/Singbox节点/V2ray节点/SSR节点/Trojan节点节点推荐">免费Clash/V2Ray | 11月13日18.3M/S|免费Shadowrocket节点/Clash节点/Singbox节点/V2ray节点/SSR节点/Trojan节点节点推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-2026-11-5.htm" title="免费Clash/V2Ray | 11月5日18.8M/S|免费SSR节点/Clash节点/Shadowrocket节点/Singbox节点/V2ray节点/Trojan节点节点推荐">免费Clash/V2Ray | 11月5日18.8M/S|免费SSR节点/Clash节点/Shadowrocket节点/Singbox节点/V2ray节点/Trojan节点节点推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-stash-2026-10-31.htm" title="免费Clash/V2Ray | 10月31日21.8M/S|免费Clash节点/Trojan节点/Singbox节点/SSR节点/V2ray节点/Shadowrocket节点节点推荐">免费Clash/V2Ray | 10月31日21.8M/S|免费Clash节点/Trojan节点/Singbox节点/SSR节点/V2ray节点/Shadowrocket节点节点推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-stash-2026-11-3.htm" title="免费Clash/V2Ray | 11月3日20.2M/S|免费Shadowrocket节点/Singbox节点/V2ray节点/Clash节点/SSR节点/Trojan节点节点推荐">免费Clash/V2Ray | 11月3日20.2M/S|免费Shadowrocket节点/Singbox节点/V2ray节点/Clash节点/SSR节点/Trojan节点节点推荐</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-16-clash-verge-rev-github.htm" title="免费Clash/V2Ray | 11月16日22.2M/S|免费SSR节点/V2ray节点/Trojan节点/Shadowrocket节点/Clash节点/Singbox节点节点推荐">免费Clash/V2Ray | 11月16日22.2M/S|免费SSR节点/V2ray节点/Trojan节点/Shadowrocket节点/Clash节点/Singbox节点节点推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-node-github-2026-11-9.htm" title="免费Clash/V2Ray | 11月9日20.8M/S|免费Shadowrocket节点/Singbox节点/Clash节点/SSR节点/Trojan节点/V2ray节点节点推荐">免费Clash/V2Ray | 11月9日20.8M/S|免费Shadowrocket节点/Singbox节点/Clash节点/SSR节点/Trojan节点/V2ray节点节点推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-18-clash-node.htm" title="免费Clash/V2Ray | 11月18日20.5M/S|免费Trojan节点/Shadowrocket节点/V2ray节点/Singbox节点/SSR节点/Clash节点节点推荐">免费Clash/V2Ray | 11月18日20.5M/S|免费Trojan节点/Shadowrocket节点/V2ray节点/Singbox节点/SSR节点/Clash节点节点推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-4-clash-node-daily-updates.htm" title="免费Clash/V2Ray | 11月4日20.6M/S|免费Singbox节点/Trojan节点/V2ray节点/Shadowrocket节点/SSR节点/Clash节点节点推荐">免费Clash/V2Ray | 11月4日20.6M/S|免费Singbox节点/Trojan节点/V2ray节点/Shadowrocket节点/SSR节点/Clash节点节点推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-28-clash-node.htm" title="免费Clash/V2Ray | 10月28日20.9M/S|免费Trojan节点/V2ray节点/Shadowrocket节点/Singbox节点/Clash节点/SSR节点节点推荐">免费Clash/V2Ray | 10月28日20.9M/S|免费Trojan节点/V2ray节点/Shadowrocket节点/Singbox节点/Clash节点/SSR节点节点推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-14-clash-node.htm" title="免费Clash/V2Ray | 11月14日18M/S|免费Clash节点/SSR节点/Singbox节点/V2ray节点/Trojan节点/Shadowrocket节点节点推荐">免费Clash/V2Ray | 11月14日18M/S|免费Clash节点/SSR节点/Singbox节点/V2ray节点/Trojan节点/Shadowrocket节点节点推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-22-free-node-subscribe.htm" title="免费Clash/V2Ray | 11月22日18.8M/S|免费Clash节点/Shadowrocket节点/SSR节点/Trojan节点/V2ray节点/Singbox节点节点推荐">免费Clash/V2Ray | 11月22日18.8M/S|免费Clash节点/Shadowrocket节点/SSR节点/Trojan节点/V2ray节点/Singbox节点节点推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-v2ray-ss-ssr-2026-10-19.htm" title="免费Clash/V2Ray | 10月19日20.4M/S|免费SSR节点/Clash节点/Singbox节点/Shadowrocket节点/V2ray节点/Trojan节点节点推荐">免费Clash/V2Ray | 10月19日20.4M/S|免费SSR节点/Clash节点/Singbox节点/Shadowrocket节点/V2ray节点/Trojan节点节点推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-2026-11-5.htm" title="免费Clash/V2Ray | 11月5日18.8M/S|免费SSR节点/Clash节点/Shadowrocket节点/Singbox节点/V2ray节点/Trojan节点节点推荐">免费Clash/V2Ray | 11月5日18.8M/S|免费SSR节点/Clash节点/Shadowrocket节点/Singbox节点/V2ray节点/Trojan节点节点推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-v2ray-ss-ssr-2026-10-17.htm" title="免费Clash/V2Ray | 10月17日21M/S|免费Shadowrocket节点/Clash节点/SSR节点/Trojan节点/Singbox节点/V2ray节点节点推荐">免费Clash/V2Ray | 10月17日21M/S|免费Shadowrocket节点/Clash节点/SSR节点/Trojan节点/Singbox节点/V2ray节点节点推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-10-clash-stash-node.htm" title="免费Clash/V2Ray | 11月10日22.5M/S|免费Shadowrocket节点/Clash节点/V2ray节点/SSR节点/Singbox节点/Trojan节点节点推荐">免费Clash/V2Ray | 11月10日22.5M/S|免费Shadowrocket节点/Clash节点/V2ray节点/SSR节点/Singbox节点/Trojan节点节点推荐</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -392,7 +392,7 @@ A：完全不需要。Shadowrocket是App Store上架的正规应用，功能完�
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">18</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
